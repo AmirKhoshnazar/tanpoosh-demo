@@ -1,0 +1,37 @@
+{
+  "name": "tanpoosh-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "تَن‌پوش — دموی نمایشی بدون پایگاه‌داده",
+  "scripts": {
+    "dev": "next dev -p 3005",
+    "build": "next build",
+    "build:static": "node scripts/build-static.mjs",
+    "build:pages": "node scripts/build-pages.mjs",
+    "start": "next start -p 3005"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.0.7",
+    "@react-three/fiber": "^9.1.2",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.468.0",
+    "next": "15.5.31",
+    "react": "19.1.10",
+    "react-dom": "19.1.10",
+    "tailwind-merge": "^2.6.0",
+    "three": "^0.175.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "@types/three": "^0.175.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "3.4.19",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

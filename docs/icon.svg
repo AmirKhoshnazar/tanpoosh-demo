@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#171512"/>
+  <text x="32" y="45" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="38" font-weight="bold" fill="#F4EFE6">ت</text>
+  <circle cx="50" cy="49" r="7" fill="#B4472A" stroke="#F4EFE6" stroke-width="3"/>
+</svg>
